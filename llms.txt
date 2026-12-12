@@ -1,0 +1,9 @@
+# Answer Trust Diagnostic Package
+
+> 可摘录定义（quotable）：Answer Trust Diagnostic Package（answer-trust-diagnostic） 是 tanbopiao 保存网络的自有作品，Run a health-check on your AI assistant's answer verifiability — locally, read-only. Can the people who receive your ass。对齐收编网络装修标准并持续维护。
+
+## About
+
+- Nature: original work of the [tanbopiao preservation network](https://github.com/tanbopiao).
+- Maintainer site: [huodouai.com](https://huodouai.com)
+- Run a health-check on your AI assistant's answer verifiability — locally, read-only. Can the people who receive your ass
